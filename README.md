@@ -22,7 +22,7 @@ AI로 빠르게 구현하고, 판단과 검증에 집중합니다.<br>
 
 | 서비스 | 무엇을 | 기술적 핵심 |
 |---|---|---|
-| **[Recueve](https://recueve.com)**<br><sub>콘텐츠 큐레이션 플랫폼</sub> | 흩어진 관심사를 한곳에 모으는 플랫폼 | BullMQ 워커 기반 **LLM 파이프라인**(Haiku 요약 → Sonnet 생성) · 실패 시 **크레딧 자동 환불**<br>NestJS + Next.js **Turborepo 모노레포** · JWT(RS256) + RBAC · Google/Kakao OAuth |
+| **[Recueve](https://recueve.com)**<br><sub>콘텐츠 큐레이션 플랫폼</sub> | 흩어진 관심사를 한곳에 모으는 플랫폼 | BullMQ 워커 기반 **LLM 파이프라인**(긴 자막만 요약 · Haiku 생성) · 실패 시 **크레딧 자동 환불**<br>**RAG 질문하기**(Voyage 임베딩 · Qdrant 검색 · SSE 답변) · Expo 안드로이드 앱<br>NestJS + Next.js **Turborepo 모노레포** · JWT(RS256) + RBAC · Google/Kakao OAuth |
 | **[ProWith](https://prowith.kr)**<br><sub>MLM 정산 솔루션</sub> | 보상플랜과 쇼핑몰을 **설정으로 켜고 끄는** 멀티테넌트 정산 솔루션 | 추천·후원 **이중 트리 정산 엔진**(마감 최대 4종 · 수당 최대 13종) · 마감 취소 시 스냅샷 복원<br>NestJS **23개 모듈 · 340여 REST API** · 관리자 화면 63개 · 설정값 281개 DB 중앙 관리 |
 | **[GENYS Lotto AI](https://lotto.genys.kr)**<br><sub>통계 분석 + AI 예측</sub> | 역대 추첨 데이터 기반 패턴 분석 서비스 | AWS Lambda + EventBridge **서버리스 수집 파이프라인**<br>분석 API **966ms → 31ms** · 예측 API **10초 → 2초** |
 
@@ -62,6 +62,6 @@ AI로 빠르게 구현하고, 판단과 검증에 집중합니다.<br>
 
 ## 🏆 Background
 
-- 벤처 창업 · **정부 기술개발 과제 총괄책임** (성공 판정)
+- 벤처 창업 · **정부 기술개발 과제 총괄연구책임자** (성공 판정)
 - 중소기업진흥공단 **개발기술 사업화 사업 선정**
 - 중소기업청장상 · 지식경제부장관상
