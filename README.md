@@ -1,6 +1,6 @@
 <div align="center">
 
-### Full-stack Developer
+### Full-stack Engineer
 
 **[jakeso.dev](https://jakeso.dev)**
 
