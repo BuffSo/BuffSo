@@ -1,9 +1,6 @@
 <div align="center">
 
-### AI를 더해 기술을 비즈니스 가치로 연결하는 풀스택 개발자
-
-AI로 빠르게 구현하고, 판단과 검증에 집중합니다.<br>
-**기획부터 디자인, 개발, 배포까지** 전 과정을 다룹니다.
+### Full-stack Developer
 
 **[jakeso.dev](https://jakeso.dev)**
 
